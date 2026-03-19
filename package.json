@@ -69,7 +69,7 @@
     "fs-extra": "^10.1.0",
     "ganache": "^7.9.0",
     "hardhat": "^2.19.4",
-    "hardhat-deploy": "^0.11.29",
+    "hardhat-deploy": "^2.0.3",
     "hardhat-gas-reporter": "^1.0.2",
     "lodash": "^4.17.21",
     "mocha": "^10.1.0",
